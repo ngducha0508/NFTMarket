@@ -1,0 +1,15 @@
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:18px 48px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:100;}
+.logo{font-family:'Syne',sans-serif;font-size:20px;font-weight:700;color:var(--text);text-decoration:none;}
+.nav-left{display:flex;align-items:center;gap:40px;}
+.nav-links{display:flex;gap:28px;}
+.nav-links a{color:var(--text2);text-decoration:none;font-size:14px;font-weight:500;transition:color .2s;position:relative;padding-bottom:2px;}
+.nav-links a:hover,.nav-links a.active{color:var(--text);}
+.nav-links a.active::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:2px;background:var(--accent);border-radius:2px;}
+.nav-right{display:flex;gap:12px;align-items:center;}
+.wallet-info{display:flex;align-items:center;gap:10px;}
+.addr-badge{background:var(--bg3);border:1px solid var(--border2);border-radius:100px;padding:7px 16px;font-size:13px;color:var(--text2);font-family:monospace;}
+.btn-connect{background:var(--accent);color:#0d0d0f;border:none;border-radius:100px;padding:10px 22px;font-size:14px;font-weight:600;cursor:pointer;transition:all .2s;}
+.btn-connect:hover:not(:disabled){background:var(--accent2);transform:translateY(-1px);}
+.btn-connect:disabled{opacity:.6;cursor:not-allowed;}
+.btn-disconnect{background:transparent;border:1px solid var(--border2);border-radius:100px;padding:7px 16px;font-size:13px;color:var(--text2);cursor:pointer;transition:all .2s;}
+.btn-disconnect:hover{border-color:#e24b4a;color:#e24b4a;}

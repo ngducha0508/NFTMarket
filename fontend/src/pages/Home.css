@@ -1,0 +1,28 @@
+.home{padding:0 48px;}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:70px 0 60px;}
+.hero-text h1{font-family:'Syne',sans-serif;font-size:56px;font-weight:800;line-height:1.1;margin-bottom:20px;letter-spacing:-1px;}
+.highlight{color:var(--accent);}
+.hero-text p{color:var(--text2);font-size:16px;line-height:1.6;margin-bottom:32px;max-width:340px;}
+.btn-hero{background:var(--accent);color:#0d0d0f;border:none;border-radius:100px;padding:14px 32px;font-size:15px;font-weight:600;cursor:pointer;transition:all .2s;}
+.btn-hero:hover{background:var(--accent2);transform:translateY(-2px);}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.hc{border-radius:16px;aspect-ratio:1;}
+.hc.c1{background:linear-gradient(135deg,#3d1c8a,#7b61ff);}
+.hc.c2{background:linear-gradient(135deg,#1a3a6b,#378add);grid-row:span 2;aspect-ratio:auto;}
+.hc.c3{background:linear-gradient(135deg,#2d1040,#9b4dca);}
+.hc.c4{background:linear-gradient(135deg,#0f3d2e,#1d9e75);grid-column:span 2;aspect-ratio:3/1;}
+.marketplace{padding:0 0 80px;}
+.section-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;flex-wrap:wrap;gap:16px;}
+.section-header h2{font-family:'Syne',sans-serif;font-size:28px;font-weight:700;}
+.filters{display:flex;gap:8px;flex-wrap:wrap;}
+.filter-btn{padding:7px 16px;border-radius:100px;border:1px solid var(--border2);background:transparent;color:var(--text2);font-size:13px;cursor:pointer;transition:all .2s;}
+.filter-btn.active{background:var(--accent);color:#0d0d0f;border-color:var(--accent);font-weight:600;}
+.filter-btn:not(.active):hover{color:var(--text);}
+.nft-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;}
+.loading-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;}
+.skeleton-card{height:320px;border-radius:16px;background:var(--bg2);animation:pulse 1.5s ease-in-out infinite;}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.empty-state{text-align:center;padding:80px 0;}
+.empty-state p{font-size:18px;color:var(--text2);margin-bottom:8px;}
+.empty-sub{font-size:14px;}
+@media(max-width:768px){.home{padding:0 20px;}.hero{grid-template-columns:1fr;padding:40px 0;}.hero-text h1{font-size:38px;}}
